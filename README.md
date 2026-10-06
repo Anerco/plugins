@@ -8,6 +8,6 @@ Claude Code plugins and mods
 
 | Plugin | What it does |
 | --- | --- |
-| [effort-cycle](https://github.com/Anerco/claude-code-effort-cycle) | Alt+E steps the effort level up and Alt+Shift+E down; the footer shows the model and level as a colored meter |
+| [effort-cycle](https://github.com/Anerco/claude-code-effort-cycle) | Change the effort level per agent with Ctrl+↑ and Ctrl+↓, shown as a colored meter in the footer and in the tasks list's subagent rows |
 
 Install one with `/plugin install <name>@anerco`.

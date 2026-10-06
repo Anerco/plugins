@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "effort-cycle",
-      "description": "Alt+E steps the effort level up and Alt+Shift+E down; the footer shows the model and level as they change",
+      "description": "Change the effort level per agent with Ctrl+↑ and Ctrl+↓, shown as a colored meter in the footer and in the tasks list's subagent rows",
       "author": {
         "name": "Aner Cohen"
       },
