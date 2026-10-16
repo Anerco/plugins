@@ -17,6 +17,18 @@
         "repo": "Anerco/claude-code-effort-cycle"
       },
       "homepage": "https://github.com/Anerco/claude-code-effort-cycle"
+    },
+    {
+      "name": "flappy-claude",
+      "description": "Flappy Bird with Claude's spark, above the prompt while Claude works",
+      "author": {
+        "name": "Aner Cohen"
+      },
+      "source": {
+        "source": "github",
+        "repo": "Anerco/claude-code-flappy-claude"
+      },
+      "homepage": "https://github.com/Anerco/claude-code-flappy-claude"
     }
   ]
 }
