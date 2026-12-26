@@ -29,6 +29,15 @@
         "repo": "Anerco/claude-code-flappy-claude"
       },
       "homepage": "https://github.com/Anerco/claude-code-flappy-claude"
+    },
+    {
+      "name": "browser-fallback",
+      "description": "When a site refuses Claude's web request, the page is opened in your Chrome through the Chrome DevTools MCP server instead",
+      "author": {
+        "name": "Aner Cohen"
+      },
+      "source": "./browser-fallback",
+      "homepage": "https://github.com/Anerco/plugins/tree/main/browser-fallback"
     }
   ]
 }
