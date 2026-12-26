@@ -1,0 +1,18 @@
+{
+  "name": "browser-fallback",
+  "version": "0.1.0",
+  "author": { "name": "Aner Cohen" },
+  "homepage": "https://github.com/Anerco/plugins/tree/main/browser-fallback#readme",
+  "repository": "https://github.com/Anerco/plugins",
+  "supportUrl": "https://github.com/Anerco/plugins/issues",
+  "license": "MIT",
+  "description": "When a site refuses Claude's web request, the page is opened in your Chrome through the Chrome DevTools MCP server instead, in subagents too",
+  "userConfig": {
+    "ownSites": {
+      "type": "string",
+      "title": "Own sites",
+      "description": "Sites whose refusals in the terminal are left alone, such as your own servers: names separated by commas, subdomains included.",
+      "default": ""
+    }
+  }
+}
